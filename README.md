@@ -2,4 +2,4 @@
 
 Static portfolio site (HTML/CSS/JS).
 
-Live: https://YOUR_USERNAME.github.io/abbu-portfolio/
+Live: https://Atef123Ahabab.github.io/Quamruzzaman_Bhuiyan_portfolio/
