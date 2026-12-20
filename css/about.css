@@ -1,0 +1,13 @@
+.about-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;margin-bottom:60px;}
+.about-card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:34px;}
+.about-card p{color:var(--muted);margin-bottom:16px;}
+.about-card p:last-child{margin-bottom:0;}
+.about-card strong{color:var(--text);}
+.about-side{display:flex;flex-direction:column;gap:14px;}
+.fact{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px;display:flex;flex-direction:column;gap:4px;}
+.fact span{font-size:.75rem;color:var(--muted);text-transform:uppercase;letter-spacing:1px;}
+.fact strong{font-size:.95rem;}
+.fact a{color:var(--accent);}
+.chips{display:flex;flex-wrap:wrap;gap:10px;}
+.chips span{background:rgba(79,140,255,.12);border:1px solid rgba(79,140,255,.3);color:#cfe0ff;padding:8px 18px;border-radius:50px;font-size:.85rem;font-weight:500;}
+@media (max-width:900px){ .about-grid{grid-template-columns:1fr;} }

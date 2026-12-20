@@ -1,0 +1,6 @@
+.contact{background:var(--bg-alt);}
+.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;}
+.contact-card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:6px;transition:border-color .2s, transform .2s;}
+.contact-card:hover{border-color:var(--accent);transform:translateY(-4px);}
+.contact-card span{font-size:.75rem;color:var(--muted);text-transform:uppercase;letter-spacing:1px;}
+.contact-card strong{font-size:1rem;color:var(--text);}

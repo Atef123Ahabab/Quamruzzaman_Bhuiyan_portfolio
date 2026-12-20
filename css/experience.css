@@ -1,0 +1,12 @@
+.timeline{position:relative;padding-left:32px;}
+.timeline::before{content:"";position:absolute;left:8px;top:0;bottom:0;width:2px;background:linear-gradient(var(--accent),var(--accent2));opacity:.4;}
+.tl-item{position:relative;padding-bottom:34px;}
+.tl-dot{position:absolute;left:-30px;top:8px;width:14px;height:14px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(79,140,255,.2);}
+.tl-card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px 28px;transition:transform .2s, border-color .2s;}
+.tl-card:hover{transform:translateX(6px);border-color:var(--accent);}
+.tl-year{display:inline-block;font-size:.75rem;font-weight:700;color:var(--accent);background:rgba(79,140,255,.12);padding:4px 12px;border-radius:50px;margin-bottom:10px;letter-spacing:.5px;}
+.tl-card h3{font-size:1.15rem;margin-bottom:4px;}
+.tl-role{color:var(--gold);font-size:.9rem;font-weight:500;margin-bottom:8px;}
+.tl-card p{color:var(--muted);font-size:.93rem;}
+.tl-card ul{margin:8px 0 0 18px;color:var(--muted);font-size:.93rem;}
+.tl-card li{margin-bottom:4px;}
